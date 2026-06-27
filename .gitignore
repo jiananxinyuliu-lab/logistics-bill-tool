@@ -1,0 +1,7 @@
+*.xlsx
+*.xls
+build/
+dist/
+__pycache__/
+*.spec
+客户/
